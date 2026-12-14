@@ -30,4 +30,4 @@
 
 内容在 [总仓库的 skills/chestnut-style-analyzer](https://github.com/chestnutzoe/chestnut-skills/tree/main/skills/chestnut-style-analyzer) 修改。本仓库由 GitHub Actions 自动发布，不手动维护第二份。修订请提交到总仓库；这里的 Issue 可以用来反馈此 Skill 的问题。
 
-本次来源：[提交 8ca3d9803429](https://github.com/chestnutzoe/chestnut-skills/commit/8ca3d9803429f0f4a23ff2b0e4c32e260bd4b1dc)。对应文件清单见 [source.json](source.json)。
+本次来源：[提交 5008d8582d03](https://github.com/chestnutzoe/chestnut-skills/commit/5008d8582d03abed4d0fe604cf7daacd6a28973c)。对应文件清单见 [source.json](source.json)。
